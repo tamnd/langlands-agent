@@ -249,7 +249,7 @@ var TopTheorems = []TopTheorem{
 	{"Langlands.kroneckerWeber", "Langlands.KroneckerWeber", "S2"},
 	{"Langlands.modularitySemistableQ", "Langlands.ModularitySemistableQ", "S4"},
 	{"Langlands.eichlerShimura", "Langlands.EichlerShimuraDeligne", "S4"},
-	{"Langlands.localLanglandsGL2_odd", "", "S5"},
+	{"Langlands.localLanglandsGL2_odd", "Langlands.LocalLanglandsGL2Odd", "S5"},
 	{"Langlands.localLanglandsGL2", "Langlands.LocalLanglandsGL2", "S6"},
 	{"Langlands.jacquetLanglandsGL2", "Langlands.JacquetLanglandsGL2", "S6"},
 	{"Langlands.localLanglandsGL", "Langlands.LocalLanglandsGL", "S8"},

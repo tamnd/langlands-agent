@@ -4,6 +4,10 @@ All changes that a user can see are in this file. The format follows Keep a Chan
 
 ## Unreleased
 
+### Changed
+
+- The top theorem `Langlands.localLanglandsGL2_odd` of milestone S5 now has the statement `Langlands.LocalLanglandsGL2Odd`. So `lgl trust` and `lgl fidelity` check the fidelity of this statement for row Q5.
+
 ## v0.5.0 (2026-11-27)
 
 ### Changed
