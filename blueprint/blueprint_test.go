@@ -163,3 +163,14 @@ func TestFaithfulStatus(t *testing.T) {
 		t.Errorf("a conjecture that passed the fidelity checks has status %s, not open", got)
 	}
 }
+
+func TestTopTheoremsHaveStatements(t *testing.T) {
+	for _, th := range TopTheorems {
+		if th.Statement == "" {
+			t.Errorf("the top theorem %s has no statement", th.Theorem)
+		}
+	}
+	if !IsTopStatement("Langlands.LocalLanglandsGL2Odd") {
+		t.Error("LocalLanglandsGL2Odd is not a top statement")
+	}
+}
